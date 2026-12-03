@@ -1,0 +1,23 @@
+# Global
+.phpunit*
+.composer
+Experimental
+composer.lock
+package-lock.json
+.phpunit.result.cache
+.php-cs-fixer.cache
+vendor/
+test/
+
+# OS Generated
+.DS_Store*
+ehthumbs.db
+Icon?
+Thumbs.db
+*.swp
+
+# phpstorm
+.idea/*
+
+# Alchemy
+.alchemy
